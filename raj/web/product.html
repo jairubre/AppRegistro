@@ -11,9 +11,31 @@
     <link rel="stylesheet" href="css/productStyle.css" />
   </head>
   <body>
+    <header class="top-navbar">
+      <a class="logo-tienda" href="/" aria-label="RAJ, página de inicio">
+        <span class="logo-letras" aria-hidden="true">RAJ</span>
+        RAJ
+      </a>
+
+      <nav class="navegacion-usuario" aria-label="Navegación principal">
+        <a class="activo" href="/product.html" aria-current="page">Productos</a>
+        <a href="/CategoriaUser.html">Categorías</a>
+        <a href="/comprasUser.html">Mis compras</a>
+      </nav>
+
+      <details class="user-menu-container">
+        <summary class="user-avatar" title="Mi cuenta">
+          <span aria-hidden="true">CP</span>
+        </summary>
+        <div class="dropdown-content">
+          <a href="chancePass.html">Cambiar contraseña</a>
+          <a href="signIn.html">Cerrar sesión / Login</a>
+        </div>
+      </details>
+    </header>
+
     <main class="pagina-productos">
-      <header class="cabecera">
-        <a class="marca" href="#" aria-label="RAJ, inicio">RAJ</a>
+      <header class="cabecera cabecera-sin-marca">
         <div class="cabecera-texto">
           <p class="etiqueta">Catálogo</p>
           <h1>Productos</h1>

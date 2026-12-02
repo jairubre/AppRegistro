@@ -6,14 +6,34 @@
     <meta name="description" content="Administración del catálogo de productos RAJ." />
     <title>Administrar productos | RAJ</title>
     <link rel="stylesheet" href="css/productStyle.css" />
+    <link rel="stylesheet" href="css/adminNavStyle.css" />
   </head>
   <body>
     <input class="modal-toggle" id="mostrar-formulario" type="checkbox" />
     <input class="modal-toggle" id="mostrar-edicion" type="checkbox" />
 
+    <header class="admin-navbar">
+      <a class="admin-logo" href="/productAdmin.html" aria-label="RAJ Administración, inicio">
+        <span aria-hidden="true">RAJ</span>
+        <span><strong>RAJ</strong><small>Administración</small></span>
+      </a>
+      <nav class="admin-navegacion" aria-label="Navegación de administración">
+        <a class="activo" href="/productAdmin.html" aria-current="page">Productos</a>
+        <a href="Categorias.html">Categorías</a>
+        <a href="compras.html">Compras</a>
+      </nav>
+      <details class="admin-cuenta">
+        <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
+        <div class="admin-menu">
+          <strong>Administrador</strong>
+          <a href="/chancePass.html">Cambiar contraseña</a>
+          <a class="admin-salir" href="/signIn.html">Cerrar sesión</a>
+        </div>
+      </details>
+    </header>
+
     <main class="pagina-productos pagina-admin">
-      <header class="cabecera">
-        <a class="marca" href="/" aria-label="RAJ, inicio">RAJ</a>
+      <header class="cabecera cabecera-admin-sin-logo">
         <div>
           <p class="etiqueta">Administración</p>
           <h1>Productos</h1>
