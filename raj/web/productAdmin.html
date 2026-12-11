@@ -6,6 +6,7 @@
     <meta name="description" content="Administración del catálogo de productos RAJ." />
     <title>Administrar productos | RAJ</title>
     <link rel="stylesheet" href="css/productStyle.css" />
+    <link rel="stylesheet" href="css/CategoriaStyle.css" />
     <link rel="stylesheet" href="css/adminNavStyle.css" />
   </head>
   <body>
@@ -19,8 +20,8 @@
       </a>
       <nav class="admin-navegacion" aria-label="Navegación de administración">
         <a class="activo" href="/productAdmin.html" aria-current="page">Productos</a>
-        <a href="Categorias.html">Categorías</a>
-        <a href="compras.html">Compras</a>
+        <a href="/Categorias.html">Categorías</a>
+        <a href="/compras.html">Compras</a>
       </nav>
       <details class="admin-cuenta">
         <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
@@ -56,11 +57,14 @@
 
         <div class="tabla-contenedor">
           <table class="tabla-admin">
-            <caption>Productos registrados y controles de administración.</caption>
+            <caption>
+              Productos registrados con su categoría y controles de administración.
+            </caption>
             <thead>
               <tr>
                 <th scope="col">Producto</th>
                 <th scope="col">Descripción</th>
+                <th scope="col">Categoría</th>
                 <th scope="col">Marca</th>
                 <th scope="col" class="numero">Precio</th>
                 <th scope="col" class="numero">Stock</th>
@@ -80,6 +84,9 @@
                   </div>
                 </td>
                 <td data-label="Descripción">Proteína de suero sabor vainilla, formato de 1 kg.</td>
+                <td data-label="Categoría">
+                  <span class="categoria-producto">Proteínas</span>
+                </td>
                 <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
                 <td data-label="Precio" class="numero precio">34,90 €</td>
                 <td data-label="Stock" class="numero"><span class="stock disponible">24 uds.</span></td>
@@ -109,6 +116,9 @@
                   </div>
                 </td>
                 <td data-label="Descripción">Creatina micronizada pura para fuerza y rendimiento.</td>
+                <td data-label="Categoría">
+                  <span class="categoria-producto">Rendimiento</span>
+                </td>
                 <td data-label="Marca"><span class="marca-producto">Core Lab</span></td>
                 <td data-label="Precio" class="numero precio">22,50 €</td>
                 <td data-label="Stock" class="numero"><span class="stock disponible">18 uds.</span></td>
@@ -138,6 +148,9 @@
                   </div>
                 </td>
                 <td data-label="Descripción">Barrita de avena y cacao con 18 gramos de proteína.</td>
+                <td data-label="Categoría">
+                  <span class="categoria-producto">Snacks</span>
+                </td>
                 <td data-label="Marca"><span class="marca-producto">NutriGo</span></td>
                 <td data-label="Precio" class="numero precio">2,95 €</td>
                 <td data-label="Stock" class="numero"><span class="stock disponible">52 uds.</span></td>
@@ -167,6 +180,9 @@
                   </div>
                 </td>
                 <td data-label="Descripción">Fórmula preentreno con cafeína, beta-alanina y citrulina.</td>
+                <td data-label="Categoría">
+                  <span class="categoria-producto">Energía</span>
+                </td>
                 <td data-label="Marca"><span class="marca-producto">Peak</span></td>
                 <td data-label="Precio" class="numero precio">27,00 €</td>
                 <td data-label="Stock" class="numero"><span class="stock agotado">Agotado</span></td>

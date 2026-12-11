@@ -1,199 +1,220 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Catálogo de productos de suplementación deportiva RAJ."
-    />
-    <title>Productos | RAJ</title>
-    <link rel="stylesheet" href="css/productStyle.css" />
-  </head>
-  <body>
-    <header class="top-navbar">
-      <a class="logo-tienda" href="/" aria-label="RAJ, página de inicio">
-        <span class="logo-letras" aria-hidden="true">RAJ</span>
-        RAJ
-      </a>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Catálogo de productos de suplementación deportiva RAJ."
+            />
+        <title>Productos | RAJ</title>
+        <link rel="stylesheet" href="css/productStyle.css" />
+        <link rel="stylesheet" href="css/CategoriaStyle.css" />
+        <link rel="stylesheet" href="css/adminNavStyle.css" />
+    </head>
+    <body>
+        <header class="admin-navbar">
+            <a class="admin-logo" href="/" aria-label="RAJ, página de inicio">
+                <span aria-hidden="true">RAJ</span>
+                <span><strong>RAJ</strong></span>
+            </a>
 
-      <nav class="navegacion-usuario" aria-label="Navegación principal">
-        <a class="activo" href="/product.html" aria-current="page">Productos</a>
-        <a href="Categorias.html">Categorías</a>
-        <a href="/comprasUser.html">Mis compras</a>
-      </nav>
+            <nav class="admin-navegacion" aria-label="Navegación principal">
+                <a class="activo" href="/product.html" aria-current="page">Productos</a>
+                <a href="/CategoriaUser.html">Categorías</a>
+                <a href="/comprasUser.html">Mis compras</a>
+            </nav>
 
-      <details class="user-menu-container">
-        <summary class="user-avatar" title="Mi cuenta">
-          <span aria-hidden="true">CP</span>
-        </summary>
-        <div class="dropdown-content">
-          <a href="chancePass.html">Cambiar contraseña</a>
-          <a href="signIn.html">Cerrar sesión / Login</a>
-        </div>
-      </details>
-    </header>
+            <details class="admin-cuenta">
+                <summary title="Mi cuenta">
+                    <span aria-hidden="true">CP</span>
+                </summary>
+                <div class="admin-menu">
+                    <a href="chancePass.html">Cambiar contraseña</a>
+                    <a href="signIn.html">Cerrar sesión / Login</a>
+                </div>
+            </details>
+        </header>
 
-    <main class="pagina-productos">
-      <header class="cabecera cabecera-sin-marca">
-        <div class="cabecera-texto">
-          <p class="etiqueta">Catálogo</p>
-          <h1>Productos</h1>
-          <p class="introduccion">
-            Consulta el inventario completo de suplementación deportiva.
-          </p>
-        </div>
-        <p class="contador"><strong>6</strong> productos</p>
-      </header>
+        <main class="pagina-productos">
+            <header class="cabecera cabecera-sin-marca">
+                <div class="cabecera-texto">
+                    <p class="etiqueta">Catálogo</p>
+                    <h1>Productos</h1>
+                    <p class="introduccion">
+                        Consulta el inventario completo de suplementación deportiva.
+                    </p>
+                </div>
+                <p class="contador"><strong>6</strong> productos</p>
+            </header>
 
-      <section class="panel-tabla" aria-labelledby="titulo-tabla">
-        <div class="panel-cabecera">
-          <div>
-            <p class="etiqueta">Inventario</p>
-            <h2 id="titulo-tabla">Listado de productos</h2>
-          </div>
-          <span class="actualizacion">Stock actualizado</span>
-        </div>
+            <section class="panel-tabla" aria-labelledby="titulo-tabla">
+                <div class="panel-cabecera">
+                    <div>
+                        <p class="etiqueta">Inventario</p>
+                        <h2 id="titulo-tabla">Listado de productos</h2>
+                    </div>
+                    <span class="actualizacion">Stock actualizado</span>
+                </div>
 
-        <div class="tabla-contenedor">
-          <table>
-            <caption>
-              Productos disponibles con su imagen, descripción, marca, precio y
-              stock.
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Producto</th>
-                <th scope="col">Descripción</th>
-                <th scope="col">Marca</th>
-                <th scope="col" class="numero">Precio</th>
-                <th scope="col" class="numero">Stock</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=160&q=80"
-                      alt="Bote de proteína de suero"
-                    />
-                    <strong>Whey Protein</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">
-                  Proteína de suero sabor vainilla, formato de 1 kg.
-                </td>
-                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
-                <td data-label="Precio" class="numero precio">34,90 €</td>
-                <td data-label="Stock" class="numero">
-                  <span class="stock disponible">24 uds.</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=160&q=80"
-                      alt="Bote de creatina monohidrato"
-                    />
-                    <strong>Creatina Monohidrato</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">
-                  Creatina micronizada pura para fuerza y rendimiento.
-                </td>
-                <td data-label="Marca"><span class="marca-producto">Core Lab</span></td>
-                <td data-label="Precio" class="numero precio">22,50 €</td>
-                <td data-label="Stock" class="numero">
-                  <span class="stock disponible">18 uds.</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1579722821273-0f6c1ddde163?auto=format&fit=crop&w=160&q=80"
-                      alt="Barrita energética de chocolate"
-                    />
-                    <strong>Barrita Energy Cacao</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">
-                  Barrita de avena y cacao con 18 gramos de proteína.
-                </td>
-                <td data-label="Marca"><span class="marca-producto">NutriGo</span></td>
-                <td data-label="Precio" class="numero precio">2,95 €</td>
-                <td data-label="Stock" class="numero">
-                  <span class="stock disponible">52 uds.</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1594882645126-14020914d58d?auto=format&fit=crop&w=160&q=80"
-                      alt="Bebida deportiva con aminoácidos"
-                    />
-                    <strong>BCAA Citrus</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">
-                  Aminoácidos esenciales 2:1:1 con sabor cítrico.
-                </td>
-                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
-                <td data-label="Precio" class="numero precio">19,90 €</td>
-                <td data-label="Stock" class="numero">
-                  <span class="stock bajo">4 uds.</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?auto=format&fit=crop&w=160&q=80"
-                      alt="Preentreno en polvo"
-                    />
-                    <strong>Pre-Workout Focus</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">
-                  Fórmula preentreno con cafeína, beta-alanina y citrulina.
-                </td>
-                <td data-label="Marca"><span class="marca-producto">Peak</span></td>
-                <td data-label="Precio" class="numero precio">27,00 €</td>
-                <td data-label="Stock" class="numero">
-                  <span class="stock agotado">Agotado</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=160&q=80"
-                      alt="Cápsulas de vitaminas"
-                    />
-                    <strong>Daily Multivitamin</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">
-                  Complejo diario de vitaminas y minerales, 90 cápsulas.
-                </td>
-                <td data-label="Marca"><span class="marca-producto">Vital+</span></td>
-                <td data-label="Precio" class="numero precio">14,75 €</td>
-                <td data-label="Stock" class="numero">
-                  <span class="stock disponible">31 uds.</span>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+                <div class="tabla-contenedor">
+                    <table>
+                        <caption>
+                            Productos disponibles con su imagen, descripción, categoría, marca,
+                            precio y stock.
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Producto</th>
+                                <th scope="col">Descripción</th>
+                                <th scope="col">Categoría</th>
+                                <th scope="col">Marca</th>
+                                <th scope="col" class="numero">Precio</th>
+                                <th scope="col" class="numero">Stock</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=160&q=80"
+                                            alt="Bote de proteína de suero"
+                                            />
+                                        <strong>Whey Protein</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Proteína de suero sabor vainilla, formato de 1 kg.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Proteínas</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
+                                <td data-label="Precio" class="numero precio">34,90 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">24 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=160&q=80"
+                                            alt="Bote de creatina monohidrato"
+                                            />
+                                        <strong>Creatina Monohidrato</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Creatina micronizada pura para fuerza y rendimiento.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Rendimiento</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">Core Lab</span></td>
+                                <td data-label="Precio" class="numero precio">22,50 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">18 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1579722821273-0f6c1ddde163?auto=format&fit=crop&w=160&q=80"
+                                            alt="Barrita energética de chocolate"
+                                            />
+                                        <strong>Barrita Energy Cacao</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Barrita de avena y cacao con 18 gramos de proteína.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Snacks</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">NutriGo</span></td>
+                                <td data-label="Precio" class="numero precio">2,95 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">52 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1594882645126-14020914d58d?auto=format&fit=crop&w=160&q=80"
+                                            alt="Bebida deportiva con aminoácidos"
+                                            />
+                                        <strong>BCAA Citrus</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Aminoácidos esenciales 2:1:1 con sabor cítrico.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Rendimiento</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
+                                <td data-label="Precio" class="numero precio">19,90 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock bajo">4 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?auto=format&fit=crop&w=160&q=80"
+                                            alt="Preentreno en polvo"
+                                            />
+                                        <strong>Pre-Workout Focus</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Fórmula preentreno con cafeína, beta-alanina y citrulina.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Energía</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">Peak</span></td>
+                                <td data-label="Precio" class="numero precio">27,00 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock agotado">Agotado</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=160&q=80"
+                                            alt="Cápsulas de vitaminas"
+                                            />
+                                        <strong>Daily Multivitamin</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Complejo diario de vitaminas y minerales, 90 cápsulas.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Salud</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">Vital+</span></td>
+                                <td data-label="Precio" class="numero precio">14,75 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">31 uds.</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
 
-      <footer>
-        <p>RAJ · Suplementación deportiva</p>
-        <p>Todos los precios incluyen impuestos.</p>
-      </footer>
-    </main>
-  </body>
+            <footer>
+                <p>RAJ · Suplementación deportiva</p>
+                <p>Todos los precios incluyen impuestos.</p>
+            </footer>
+        </main>
+    </body>
 </html>
