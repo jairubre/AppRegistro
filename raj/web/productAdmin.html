@@ -1,326 +1,330 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Administración del catálogo de productos RAJ." />
-    <title>Administrar productos | RAJ</title>
-    <link rel="stylesheet" href="css/productStyle.css" />
-    <link rel="stylesheet" href="css/CategoriaStyle.css" />
-    <link rel="stylesheet" href="css/adminNavStyle.css" />
-  </head>
-  <body>
-    <input class="modal-toggle" id="mostrar-formulario" type="checkbox" />
-    <input class="modal-toggle" id="mostrar-edicion" type="checkbox" />
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Administración del catálogo de productos RAJ." />
+        <title>Administrar productos | RAJ</title>
+        <link rel="stylesheet" href="css/productStyle.css" />
+        <link rel="stylesheet" href="css/CategoriaStyle.css" />
+        <link rel="stylesheet" href="css/adminNavStyle.css" />
+    </head>
+    <body>
+        <input class="modal-toggle" id="mostrar-formulario" type="checkbox" />
+        <input class="modal-toggle" id="mostrar-edicion" type="checkbox" />
 
-    <header class="admin-navbar">
-      <a class="admin-logo" href="/productAdmin.html" aria-label="RAJ Administración, inicio">
-        <span aria-hidden="true">RAJ</span>
-        <span><strong>RAJ</strong><small>Administración</small></span>
-      </a>
-      <nav class="admin-navegacion" aria-label="Navegación de administración">
-        <a class="activo" href="/productAdmin.html" aria-current="page">Productos</a>
-        <a href="/Categorias.html">Categorías</a>
-        <a href="/compras.html">Compras</a>
-      </nav>
-      <details class="admin-cuenta">
-        <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
-        <div class="admin-menu">
-          <strong>Administrador</strong>
-          <a href="/chancePass.html">Cambiar contraseña</a>
-          <a class="admin-salir" href="/signIn.html">Cerrar sesión</a>
-        </div>
-      </details>
-    </header>
-
-    <main class="pagina-productos pagina-admin">
-      <header class="cabecera cabecera-admin-sin-logo">
-        <div>
-          <p class="etiqueta">Administración</p>
-          <h1>Productos</h1>
-          <p class="introduccion">Gestiona el catálogo y mantén actualizado el inventario.</p>
-        </div>
-        <label class="btn-anadir" for="mostrar-formulario">
-          <span aria-hidden="true">+</span>
-          Añadir producto
-        </label>
-      </header>
-
-      <section class="panel-tabla" aria-labelledby="titulo-tabla">
-        <div class="panel-cabecera">
-          <div>
-            <p class="etiqueta">Inventario</p>
-            <h2 id="titulo-tabla">Listado de productos</h2>
-          </div>
-          <span class="actualizacion">4 productos registrados</span>
-        </div>
-
-        <div class="tabla-contenedor">
-          <table class="tabla-admin">
-            <caption>
-              Productos registrados con su categoría y controles de administración.
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Producto</th>
-                <th scope="col">Descripción</th>
-                <th scope="col">Categoría</th>
-                <th scope="col">Marca</th>
-                <th scope="col" class="numero">Precio</th>
-                <th scope="col" class="numero">Stock</th>
-                <th scope="col" class="acciones">Borrar</th>
-                <th scope="col" class="acciones">Editar</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=160&q=80"
-                      alt="Bote de proteína de suero"
-                    />
-                    <strong>Whey Protein</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">Proteína de suero sabor vainilla, formato de 1 kg.</td>
-                <td data-label="Categoría">
-                  <span class="categoria-producto">Proteínas</span>
-                </td>
-                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
-                <td data-label="Precio" class="numero precio">34,90 €</td>
-                <td data-label="Stock" class="numero"><span class="stock disponible">24 uds.</span></td>
-                <td data-label="Borrar" class="acciones">
-                  <button class="btn-borrar" type="button" aria-label="Borrar Whey Protein" title="Borrar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
-                    </svg>
-                  </button>
-                </td>
-                <td data-label="Editar" class="acciones">
-                  <label class="btn-editar" for="mostrar-edicion" aria-label="Editar Whey Protein" title="Editar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
-                    </svg>
-                  </label>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=160&q=80"
-                      alt="Bote de creatina monohidrato"
-                    />
-                    <strong>Creatina Monohidrato</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">Creatina micronizada pura para fuerza y rendimiento.</td>
-                <td data-label="Categoría">
-                  <span class="categoria-producto">Rendimiento</span>
-                </td>
-                <td data-label="Marca"><span class="marca-producto">Core Lab</span></td>
-                <td data-label="Precio" class="numero precio">22,50 €</td>
-                <td data-label="Stock" class="numero"><span class="stock disponible">18 uds.</span></td>
-                <td data-label="Borrar" class="acciones">
-                  <button class="btn-borrar" type="button" aria-label="Borrar Creatina Monohidrato" title="Borrar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
-                    </svg>
-                  </button>
-                </td>
-                <td data-label="Editar" class="acciones">
-                  <label class="btn-editar" for="mostrar-edicion" aria-label="Editar Creatina Monohidrato" title="Editar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
-                    </svg>
-                  </label>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1579722821273-0f6c1ddde163?auto=format&fit=crop&w=160&q=80"
-                      alt="Barrita energética de chocolate"
-                    />
-                    <strong>Barrita Energy Cacao</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">Barrita de avena y cacao con 18 gramos de proteína.</td>
-                <td data-label="Categoría">
-                  <span class="categoria-producto">Snacks</span>
-                </td>
-                <td data-label="Marca"><span class="marca-producto">NutriGo</span></td>
-                <td data-label="Precio" class="numero precio">2,95 €</td>
-                <td data-label="Stock" class="numero"><span class="stock disponible">52 uds.</span></td>
-                <td data-label="Borrar" class="acciones">
-                  <button class="btn-borrar" type="button" aria-label="Borrar Barrita Energy Cacao" title="Borrar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
-                    </svg>
-                  </button>
-                </td>
-                <td data-label="Editar" class="acciones">
-                  <label class="btn-editar" for="mostrar-edicion" aria-label="Editar Barrita Energy Cacao" title="Editar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
-                    </svg>
-                  </label>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Producto">
-                  <div class="producto">
-                    <img
-                      src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?auto=format&fit=crop&w=160&q=80"
-                      alt="Preentreno en polvo"
-                    />
-                    <strong>Pre-Workout Focus</strong>
-                  </div>
-                </td>
-                <td data-label="Descripción">Fórmula preentreno con cafeína, beta-alanina y citrulina.</td>
-                <td data-label="Categoría">
-                  <span class="categoria-producto">Energía</span>
-                </td>
-                <td data-label="Marca"><span class="marca-producto">Peak</span></td>
-                <td data-label="Precio" class="numero precio">27,00 €</td>
-                <td data-label="Stock" class="numero"><span class="stock agotado">Agotado</span></td>
-                <td data-label="Borrar" class="acciones">
-                  <button class="btn-borrar" type="button" aria-label="Borrar Pre-Workout Focus" title="Borrar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
-                    </svg>
-                  </button>
-                </td>
-                <td data-label="Editar" class="acciones">
-                  <label class="btn-editar" for="mostrar-edicion" aria-label="Editar Pre-Workout Focus" title="Editar producto">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
-                    </svg>
-                  </label>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-    </main>
-
-    <section class="modal-producto modal-anadir" role="dialog" aria-modal="true" aria-labelledby="titulo-formulario">
-      <label class="modal-fondo" for="mostrar-formulario" aria-label="Cerrar formulario"></label>
-      <div class="modal-contenido">
-        <header class="modal-cabecera">
-          <div>
-            <p class="etiqueta">Nuevo registro</p>
-            <h2 id="titulo-formulario">Añadir producto</h2>
-          </div>
-          <label class="btn-cerrar" for="mostrar-formulario" aria-label="Cerrar formulario">×</label>
+        <header class="admin-navbar">
+            <a class="admin-logo" href="/productAdmin.html" aria-label="RAJ Administración, inicio">
+                <span aria-hidden="true">RAJ</span>
+                <span><strong>RAJ</strong><small>Administración</small></span>
+            </a>
+            <nav class="admin-navegacion" aria-label="Navegación de administración">
+                <a class="activo" href="/productAdmin.html" aria-current="page">Productos</a>
+                <a href="/Categorias.html">Categorías</a>
+                <a href="/compras.html">Compras</a>
+            </nav>
+            <details class="admin-cuenta">
+                <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
+                <div class="admin-menu">
+                    <strong>Administrador</strong>
+                    <a href="/chancePass.html">Cambiar contraseña</a>
+                    <a class="admin-salir" href="/signIn.html">Cerrar sesión</a>
+                </div>
+            </details>
         </header>
 
-        <form class="form-producto" action="#" method="post">
-          <div class="campo campo-completo">
-            <label for="name">Nombre <span aria-hidden="true">*</span></label>
-            <input id="name" name="name" type="text" maxlength="255" placeholder="Ej. Whey Protein" required />
-          </div>
+        <main class="pagina-productos pagina-admin">
+            <header class="cabecera cabecera-admin-sin-logo">
+                <div>
+                    <p class="etiqueta">Administración</p>
+                    <h1>Productos</h1>
+                    <p class="introduccion">Gestiona el catálogo y mantén actualizado el inventario.</p>
+                </div>
+                <label class="btn-anadir" for="mostrar-formulario">
+                    <span aria-hidden="true">+</span>
+                    Añadir producto
+                </label>
+            </header>
 
-          <div class="campo campo-completo">
-            <label for="description">Descripción</label>
-            <textarea id="description" name="description" rows="4" placeholder="Describe brevemente el producto"></textarea>
-          </div>
+            <section class="panel-tabla" aria-labelledby="titulo-tabla">
+                <div class="panel-cabecera">
+                    <div>
+                        <p class="etiqueta">Inventario</p>
+                        <h2 id="titulo-tabla">Listado de productos</h2>
+                    </div>
+                    <span class="actualizacion">4 productos registrados</span>
+                </div>
 
-          <div class="campo">
-            <label for="brand">Marca</label>
-            <input id="brand" name="brand" type="text" maxlength="100" placeholder="Ej. RAJ" />
-          </div>
+                <div class="tabla-contenedor">
+                    <table class="tabla-admin">
+                        <caption>
+                            Productos registrados con su categoría y controles de administración.
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Producto</th>
+                                <th scope="col">Descripción</th>
+                                <th scope="col">Categoría</th>
+                                <th scope="col">Marca</th>
+                                <th scope="col" class="numero">Precio</th>
+                                <th scope="col" class="numero">Stock</th>
+                                <th scope="col" class="acciones">Borrar</th>
+                                <th scope="col" class="acciones">Editar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="img/whey-1kg.webp"
+                                            alt="Bote de proteína de suero"
+                                            />
+                                        <strong>Whey Protein</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Proteína de suero sabor vainilla, formato de 1 kg.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Proteínas</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
+                                <td data-label="Precio" class="numero precio">34,90 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">24 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="img/creatina-300g.webp"
+                                            alt="Bote de creatina monohidrato"
+                                            />
+                                        <strong>Creatina Monohidrato</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Creatina micronizada pura para fuerza y rendimiento.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Rendimiento</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">Core Lab</span></td>
+                                <td data-label="Precio" class="numero precio">22,50 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">18 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="img/whey-1kg.webp"
+                                            alt="Barrita energética de chocolate"
+                                            />
+                                        <strong>Barrita Energy Cacao</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Barrita de avena y cacao con 18 gramos de proteína.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Snacks</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">NutriGo</span></td>
+                                <td data-label="Precio" class="numero precio">2,95 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">52 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="img/pea-1kg.webp"
+                                            alt="Bebida deportiva con aminoácidos"
+                                            />
+                                        <strong>BCAA Citrus</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Aminoácidos esenciales 2:1:1 con sabor cítrico.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Rendimiento</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">RAJ</span></td>
+                                <td data-label="Precio" class="numero precio">19,90 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock bajo">4 uds.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="img/creatina-300g.webp"
+                                            alt="Preentreno en polvo"
+                                            />
+                                        <strong>Pre-Workout Focus</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Fórmula preentreno con cafeína, beta-alanina y citrulina.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Energía</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">Peak</span></td>
+                                <td data-label="Precio" class="numero precio">27,00 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock agotado">Agotado</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Producto">
+                                    <div class="producto">
+                                        <img
+                                            src="img/omega3.webp"
+                                            alt="Cápsulas de vitaminas"
+                                            />
+                                        <strong>Daily Multivitamin</strong>
+                                    </div>
+                                </td>
+                                <td data-label="Descripción">
+                                    Complejo diario de vitaminas y minerales, 90 cápsulas.
+                                </td>
+                                <td data-label="Categoría">
+                                    <span class="categoria-producto">Salud</span>
+                                </td>
+                                <td data-label="Marca"><span class="marca-producto">Vital+</span></td>
+                                <td data-label="Precio" class="numero precio">14,75 €</td>
+                                <td data-label="Stock" class="numero">
+                                    <span class="stock disponible">31 uds.</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
 
-          <div class="campo">
-            <label for="imageUrl">URL de la imagen</label>
-            <input id="imageUrl" name="imageUrl" type="url" maxlength="500" placeholder="https://..." />
-          </div>
+        <section class="modal-producto modal-anadir" role="dialog" aria-modal="true" aria-labelledby="titulo-formulario">
+            <label class="modal-fondo" for="mostrar-formulario" aria-label="Cerrar formulario"></label>
+            <div class="modal-contenido">
+                <header class="modal-cabecera">
+                    <div>
+                        <p class="etiqueta">Nuevo registro</p>
+                        <h2 id="titulo-formulario">Añadir producto</h2>
+                    </div>
+                    <label class="btn-cerrar" for="mostrar-formulario" aria-label="Cerrar formulario">×</label>
+                </header>
 
-          <div class="campo">
-            <label for="price">Precio <span aria-hidden="true">*</span></label>
-            <div class="campo-moneda">
-              <input id="price" name="price" type="number" min="0" step="0.01" placeholder="0,00" required />
-              <span aria-hidden="true">€</span>
+                <form class="form-producto" action="#" method="post">
+                    <div class="campo campo-completo">
+                        <label for="name">Nombre <span aria-hidden="true">*</span></label>
+                        <input id="name" name="name" type="text" maxlength="255" placeholder="Ej. Whey Protein" required />
+                    </div>
+
+                    <div class="campo campo-completo">
+                        <label for="description">Descripción</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Describe brevemente el producto"></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="brand">Marca</label>
+                        <input id="brand" name="brand" type="text" maxlength="100" placeholder="Ej. RAJ" />
+                    </div>
+
+                    <div class="campo">
+                        <label for="imageUrl">URL de la imagen</label>
+                        <input id="imageUrl" name="imageUrl" type="url" maxlength="500" placeholder="https://..." />
+                    </div>
+
+                    <div class="campo">
+                        <label for="price">Precio <span aria-hidden="true">*</span></label>
+                        <div class="campo-moneda">
+                            <input id="price" name="price" type="number" min="0" step="0.01" placeholder="0,00" required />
+                            <span aria-hidden="true">€</span>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="stock">Stock <span aria-hidden="true">*</span></label>
+                        <input id="stock" name="stock" type="number" min="0" step="1" value="0" required />
+                    </div>
+
+                    <p class="nota-formulario campo-completo">Los campos marcados con * son obligatorios.</p>
+
+                    <div class="acciones-formulario campo-completo">
+                        <label class="btn-secundario" for="mostrar-formulario">Cancelar</label>
+                        <button class="btn-guardar" type="submit">Añadir producto</button>
+                    </div>
+                </form>
             </div>
-          </div>
+        </section>
 
-          <div class="campo">
-            <label for="stock">Stock <span aria-hidden="true">*</span></label>
-            <input id="stock" name="stock" type="number" min="0" step="1" value="0" required />
-          </div>
+        <section class="modal-producto modal-editar" role="dialog" aria-modal="true" aria-labelledby="titulo-edicion">
+            <label class="modal-fondo" for="mostrar-edicion" aria-label="Cerrar formulario de edición"></label>
+            <div class="modal-contenido">
+                <header class="modal-cabecera">
+                    <div>
+                        <p class="etiqueta">Editar registro</p>
+                        <h2 id="titulo-edicion">Editar producto</h2>
+                    </div>
+                    <label class="btn-cerrar" for="mostrar-edicion" aria-label="Cerrar formulario">×</label>
+                </header>
 
-          <p class="nota-formulario campo-completo">Los campos marcados con * son obligatorios.</p>
+                <form class="form-producto" action="#" method="post">
+                    <div class="campo campo-completo">
+                        <label for="edit-name">Nombre <span aria-hidden="true">*</span></label>
+                        <input id="edit-name" name="name" type="text" maxlength="255" value="Whey Protein" required />
+                    </div>
 
-          <div class="acciones-formulario campo-completo">
-            <label class="btn-secundario" for="mostrar-formulario">Cancelar</label>
-            <button class="btn-guardar" type="submit">Añadir producto</button>
-          </div>
-        </form>
-      </div>
-    </section>
+                    <div class="campo campo-completo">
+                        <label for="edit-description">Descripción</label>
+                        <textarea id="edit-description" name="description" rows="4">Proteína de suero sabor vainilla, formato de 1 kg.</textarea>
+                    </div>
 
-    <section class="modal-producto modal-editar" role="dialog" aria-modal="true" aria-labelledby="titulo-edicion">
-      <label class="modal-fondo" for="mostrar-edicion" aria-label="Cerrar formulario de edición"></label>
-      <div class="modal-contenido">
-        <header class="modal-cabecera">
-          <div>
-            <p class="etiqueta">Editar registro</p>
-            <h2 id="titulo-edicion">Editar producto</h2>
-          </div>
-          <label class="btn-cerrar" for="mostrar-edicion" aria-label="Cerrar formulario">×</label>
-        </header>
+                    <div class="campo">
+                        <label for="edit-brand">Marca</label>
+                        <input id="edit-brand" name="brand" type="text" maxlength="100" value="RAJ" />
+                    </div>
 
-        <form class="form-producto" action="#" method="post">
-          <div class="campo campo-completo">
-            <label for="edit-name">Nombre <span aria-hidden="true">*</span></label>
-            <input id="edit-name" name="name" type="text" maxlength="255" value="Whey Protein" required />
-          </div>
+                    <div class="campo">
+                        <label for="edit-imageUrl">URL de la imagen</label>
+                        <input
+                            id="edit-imageUrl"
+                            name="imageUrl"
+                            type="url"
+                            maxlength="500"
+                            value="https://images.unsplash.com/photo-1593095948071-474c5cc2989d"
+                            />
+                    </div>
 
-          <div class="campo campo-completo">
-            <label for="edit-description">Descripción</label>
-            <textarea id="edit-description" name="description" rows="4">Proteína de suero sabor vainilla, formato de 1 kg.</textarea>
-          </div>
+                    <div class="campo">
+                        <label for="edit-price">Precio <span aria-hidden="true">*</span></label>
+                        <div class="campo-moneda">
+                            <input id="edit-price" name="price" type="number" min="0" step="0.01" value="34.90" required />
+                            <span aria-hidden="true">€</span>
+                        </div>
+                    </div>
 
-          <div class="campo">
-            <label for="edit-brand">Marca</label>
-            <input id="edit-brand" name="brand" type="text" maxlength="100" value="RAJ" />
-          </div>
+                    <div class="campo">
+                        <label for="edit-stock">Stock <span aria-hidden="true">*</span></label>
+                        <input id="edit-stock" name="stock" type="number" min="0" step="1" value="24" required />
+                    </div>
 
-          <div class="campo">
-            <label for="edit-imageUrl">URL de la imagen</label>
-            <input
-              id="edit-imageUrl"
-              name="imageUrl"
-              type="url"
-              maxlength="500"
-              value="https://images.unsplash.com/photo-1593095948071-474c5cc2989d"
-            />
-          </div>
+                    <p class="nota-formulario campo-completo">Los campos marcados con * son obligatorios.</p>
 
-          <div class="campo">
-            <label for="edit-price">Precio <span aria-hidden="true">*</span></label>
-            <div class="campo-moneda">
-              <input id="edit-price" name="price" type="number" min="0" step="0.01" value="34.90" required />
-              <span aria-hidden="true">€</span>
+                    <div class="acciones-formulario campo-completo">
+                        <label class="btn-secundario" for="mostrar-edicion">Cancelar</label>
+                        <button class="btn-guardar" type="submit">Guardar cambios</button>
+                    </div>
+                </form>
             </div>
-          </div>
-
-          <div class="campo">
-            <label for="edit-stock">Stock <span aria-hidden="true">*</span></label>
-            <input id="edit-stock" name="stock" type="number" min="0" step="1" value="24" required />
-          </div>
-
-          <p class="nota-formulario campo-completo">Los campos marcados con * son obligatorios.</p>
-
-          <div class="acciones-formulario campo-completo">
-            <label class="btn-secundario" for="mostrar-edicion">Cancelar</label>
-            <button class="btn-guardar" type="submit">Guardar cambios</button>
-          </div>
-        </form>
-      </div>
-    </section>
-  </body>
+        </section>
+    </body>
 </html>
