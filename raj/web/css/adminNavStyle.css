@@ -1,0 +1,204 @@
+.admin-navbar {
+  position: sticky;
+  z-index: 50;
+  top: 0;
+  display: grid;
+  width: 100%;
+  min-height: 4.8rem;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 0.75rem max(1.5rem, calc((100% - 1280px) / 2));
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid var(--borde);
+  box-shadow: 0 12px 35px -28px rgba(31, 58, 46, 0.65);
+  backdrop-filter: blur(14px);
+}
+
+.cabecera-admin-sin-logo {
+  grid-template-columns: 1fr auto;
+}
+
+.admin-logo {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.admin-logo > span:first-child {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--texto);
+  background: var(--acento);
+  border-radius: 50%;
+  font-size: 0.62rem;
+  font-weight: 800;
+}
+
+.admin-logo > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+}
+
+.admin-logo strong {
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.admin-logo small {
+  color: var(--texto-suave);
+  font-size: 0.55rem;
+}
+
+.admin-navegacion {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  background: var(--fondo-claro);
+  border-radius: 999px;
+}
+
+.admin-navegacion a {
+  padding: 0.6rem 1rem;
+  color: var(--texto-suave);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-navegacion a:hover,
+.admin-navegacion a.activo {
+  color: var(--texto);
+  background: var(--blanco);
+  box-shadow: 0 4px 14px -10px rgba(31, 58, 46, 0.5);
+}
+
+.admin-cuenta {
+  position: relative;
+  justify-self: end;
+}
+
+.admin-cuenta summary {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  place-items: center;
+  color: var(--marron);
+  background: var(--acento);
+  border: 3px solid var(--blanco);
+  border-radius: 50%;
+  box-shadow: 0 5px 16px -8px rgba(31, 58, 46, 0.55);
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.6rem;
+  font-weight: 800;
+}
+
+.admin-cuenta summary::-webkit-details-marker {
+  display: none;
+}
+
+.admin-logo:focus-visible,
+.admin-navegacion a:focus-visible,
+.admin-cuenta summary:focus-visible,
+.admin-menu a:focus-visible {
+  outline: 2px solid var(--marron);
+  outline-offset: 3px;
+}
+
+.admin-menu {
+  position: absolute;
+  top: calc(100% + 0.8rem);
+  right: 0;
+  display: flex;
+  width: 14rem;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 18px;
+  box-shadow: 0 22px 50px -18px rgba(31, 58, 46, 0.45);
+}
+
+.admin-menu strong {
+  padding: 0.6rem 0.7rem 0.75rem;
+  color: var(--texto);
+  border-bottom: 1px solid var(--borde);
+  font-size: 0.7rem;
+}
+
+.admin-menu a {
+  padding: 0.7rem;
+  color: var(--texto);
+  border-radius: 11px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-menu a:hover {
+  background: var(--fondo-claro);
+}
+
+.admin-menu .admin-salir {
+  color: #9a5555;
+}
+
+@media (max-width: 760px) {
+  .admin-navbar {
+    grid-template-columns: 1fr auto;
+    gap: 1rem;
+    padding-inline: 1rem;
+  }
+
+  .admin-navegacion {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    overflow-x: auto;
+    justify-content: center;
+    border-radius: 14px;
+  }
+
+  .admin-navegacion a {
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .cabecera-admin-sin-logo {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecera-admin-sin-logo .btn-anadir,
+  .cabecera-admin-sin-logo .acciones-cabecera {
+    grid-column: 1;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .admin-logo > span:last-child {
+    display: none;
+  }
+
+  .admin-navegacion a {
+    padding-inline: 0.65rem;
+    font-size: 0.62rem;
+  }
+
+  .admin-menu {
+    right: -0.2rem;
+    width: min(14rem, calc(100vw - 2rem));
+  }
+}

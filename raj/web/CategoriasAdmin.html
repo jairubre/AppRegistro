@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Administración de categorías de productos RAJ." />
+    <title>Categorías | RAJ</title>
+    <link rel="stylesheet" href="css/CategoriaStyle.css" />
+    <link rel="stylesheet" href="css/adminNavStyle.css" />
+  </head>
+  <body>
+    <input class="modal-toggle" id="mostrar-categoria" type="checkbox" />
+    <input class="modal-toggle" id="editar-categoria" type="checkbox" />
+
+    <header class="admin-navbar">
+      <a class="admin-logo" href="/productAdmin.html" aria-label="RAJ Administración, inicio">
+        <span aria-hidden="true">RAJ</span>
+        <span><strong>RAJ</strong><small>Administración</small></span>
+      </a>
+      <nav class="admin-navegacion" aria-label="Navegación de administración">
+        <a href="/product.html">Productos</a>
+        <a class="activo" href="/CategoriasUser.html" aria-current="page">Categorías</a>
+        <a href="/compras.html">Compras</a>
+      </nav>
+      <details class="admin-cuenta">
+        <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
+        <div class="admin-menu">
+          <strong>Administrador</strong>
+          <a href="/chancePass.html">Cambiar contraseña</a>
+          <a class="admin-salir" href="/signIn.html">Cerrar sesión</a>
+        </div>
+      </details>
+    </header>
+
+    <main class="pagina-productos pagina-admin">
+      <header class="cabecera cabecera-admin-sin-logo">
+        <div>
+          <p class="etiqueta">Administración</p>
+          <h1>Categorías</h1>
+          <p class="introduccion">
+            Organiza el catálogo mediante categorías y subcategorías de productos.
+          </p>
+        </div>
+        <label class="btn-anadir" for="mostrar-categoria">
+          <span aria-hidden="true">+</span>
+          Añadir categoría
+        </label>
+      </header>
+
+      <section class="panel-tabla" aria-labelledby="titulo-categorias">
+        <div class="panel-cabecera">
+          <div>
+            <p class="etiqueta">Organización</p>
+            <h2 id="titulo-categorias">Listado de categorías</h2>
+          </div>
+          <span class="actualizacion">6 categorías registradas</span>
+        </div>
+
+        <div class="tabla-contenedor">
+          <table class="tabla-admin tabla-categorias">
+            <caption>
+              Categorías y subcategorías registradas con controles de administración.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Categoría</th>
+                <th scope="col">Subcategoría</th>
+                <th scope="col" class="acciones">Borrar</th>
+                <th scope="col" class="acciones">Editar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">PR</span>
+                    <strong>Proteínas</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Proteína de suero</span>
+                </td>
+                <td data-label="Borrar" class="acciones">
+                  <button class="btn-borrar" type="button" aria-label="Borrar Proteínas, Proteína de suero" title="Borrar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
+                    </svg>
+                  </button>
+                </td>
+                <td data-label="Editar" class="acciones">
+                  <label class="btn-editar" for="editar-categoria" aria-label="Editar Proteínas, Proteína de suero" title="Editar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
+                    </svg>
+                  </label>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">PR</span>
+                    <strong>Proteínas</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Proteína vegetal</span>
+                </td>
+                <td data-label="Borrar" class="acciones">
+                  <button class="btn-borrar" type="button" aria-label="Borrar Proteínas, Proteína vegetal" title="Borrar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
+                    </svg>
+                  </button>
+                </td>
+                <td data-label="Editar" class="acciones">
+                  <label class="btn-editar" for="editar-categoria" aria-label="Editar Proteínas, Proteína vegetal" title="Editar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
+                    </svg>
+                  </label>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">RE</span>
+                    <strong>Rendimiento</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Creatina</span>
+                </td>
+                <td data-label="Borrar" class="acciones">
+                  <button class="btn-borrar" type="button" aria-label="Borrar Rendimiento, Creatina" title="Borrar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
+                    </svg>
+                  </button>
+                </td>
+                <td data-label="Editar" class="acciones">
+                  <label class="btn-editar" for="editar-categoria" aria-label="Editar Rendimiento, Creatina" title="Editar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
+                    </svg>
+                  </label>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">EN</span>
+                    <strong>Energía</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Preentreno</span>
+                </td>
+                <td data-label="Borrar" class="acciones">
+                  <button class="btn-borrar" type="button" aria-label="Borrar Energía, Preentreno" title="Borrar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
+                    </svg>
+                  </button>
+                </td>
+                <td data-label="Editar" class="acciones">
+                  <label class="btn-editar" for="editar-categoria" aria-label="Editar Energía, Preentreno" title="Editar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
+                    </svg>
+                  </label>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">SA</span>
+                    <strong>Salud</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Vitaminas</span>
+                </td>
+                <td data-label="Borrar" class="acciones">
+                  <button class="btn-borrar" type="button" aria-label="Borrar Salud, Vitaminas" title="Borrar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
+                    </svg>
+                  </button>
+                </td>
+                <td data-label="Editar" class="acciones">
+                  <label class="btn-editar" for="editar-categoria" aria-label="Editar Salud, Vitaminas" title="Editar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
+                    </svg>
+                  </label>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">SN</span>
+                    <strong>Snacks</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Barritas proteicas</span>
+                </td>
+                <td data-label="Borrar" class="acciones">
+                  <button class="btn-borrar" type="button" aria-label="Borrar Snacks, Barritas proteicas" title="Borrar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" />
+                    </svg>
+                  </button>
+                </td>
+                <td data-label="Editar" class="acciones">
+                  <label class="btn-editar" for="editar-categoria" aria-label="Editar Snacks, Barritas proteicas" title="Editar categoría">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3" />
+                    </svg>
+                  </label>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer>
+        <p>RAJ · Panel de administración</p>
+        <p>Categorías del catálogo</p>
+      </footer>
+    </main>
+
+    <section
+      class="modal-producto modal-anadir-categoria"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="titulo-nueva-categoria"
+    >
+      <label class="modal-fondo" for="mostrar-categoria" aria-label="Cerrar formulario"></label>
+      <div class="modal-contenido modal-contenido-corto">
+        <header class="modal-cabecera">
+          <div>
+            <p class="etiqueta">Nuevo registro</p>
+            <h2 id="titulo-nueva-categoria">Añadir categoría</h2>
+          </div>
+          <label class="btn-cerrar" for="mostrar-categoria" aria-label="Cerrar formulario">×</label>
+        </header>
+
+        <form class="form-producto" action="#" method="post">
+          <div class="campo campo-completo">
+            <label for="category">Categoría <span aria-hidden="true">*</span></label>
+            <input
+              id="category"
+              name="category"
+              type="text"
+              maxlength="100"
+              placeholder="Ej. Proteínas"
+              required
+            />
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="subcategory">Subcategoría <span aria-hidden="true">*</span></label>
+            <input
+              id="subcategory"
+              name="subcategory"
+              type="text"
+              maxlength="100"
+              placeholder="Ej. Proteína de suero"
+              required
+            />
+          </div>
+
+          <p class="nota-formulario campo-completo">Los campos marcados con * son obligatorios.</p>
+
+          <div class="acciones-formulario campo-completo">
+            <label class="btn-secundario" for="mostrar-categoria">Cancelar</label>
+            <button class="btn-guardar" type="submit">Añadir categoría</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section
+      class="modal-producto modal-editar-categoria"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="titulo-editar-categoria"
+    >
+      <label class="modal-fondo" for="editar-categoria" aria-label="Cerrar formulario de edición"></label>
+      <div class="modal-contenido modal-contenido-corto">
+        <header class="modal-cabecera">
+          <div>
+            <p class="etiqueta">Editar registro</p>
+            <h2 id="titulo-editar-categoria">Editar categoría</h2>
+          </div>
+          <label class="btn-cerrar" for="editar-categoria" aria-label="Cerrar formulario">×</label>
+        </header>
+
+        <form class="form-producto" action="#" method="post">
+          <div class="campo campo-completo">
+            <label for="edit-category">Categoría <span aria-hidden="true">*</span></label>
+            <input
+              id="edit-category"
+              name="category"
+              type="text"
+              maxlength="100"
+              value="Proteínas"
+              required
+            />
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="edit-subcategory">Subcategoría <span aria-hidden="true">*</span></label>
+            <input
+              id="edit-subcategory"
+              name="subcategory"
+              type="text"
+              maxlength="100"
+              value="Proteína de suero"
+              required
+            />
+          </div>
+
+          <p class="nota-formulario campo-completo">Los campos marcados con * son obligatorios.</p>
+
+          <div class="acciones-formulario campo-completo">
+            <label class="btn-secundario" for="editar-categoria">Cancelar</label>
+            <button class="btn-guardar" type="submit">Guardar cambios</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
