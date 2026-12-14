@@ -258,7 +258,8 @@ import {User} from './User.js'
                         Number(this.zipCode.value.trim()),
                         Number(this.phone.value.trim()),
                         this.email.value.trim(),
-                        this.password.value.trim()
+                        this.password.value.trim(),
+                         "USER"
                         );
                         console.log(JSON.stringify(user));
                         //console.log(JSON.stringify(usuario));
