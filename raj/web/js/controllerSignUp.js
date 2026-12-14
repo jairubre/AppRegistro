@@ -248,18 +248,19 @@ import {User} from './User.js'
 
                   //Nos creamos una clase de user para guardar todos los campos de mi formulario
                 const user = new User(
-                        null,
-                        this.name.value.trim(),
-                        this.surname.value.trim(),
-                        this.middlename.value.trim(),
-                        this.street.value.trim(),
-                        this.city.value.trim(),
-                        this.locality.value.trim(),
-                        Number(this.zipCode.value.trim()),
-                        Number(this.phone.value.trim()),
-                        this.email.value.trim(),
-                        this.password.value.trim()
-                        );
+        null,
+        this.name.value.trim(),
+        this.surname.value.trim(),
+        this.middlename.value.trim(),
+        this.street.value.trim(),
+        this.city.value.trim(),
+        this.locality.value.trim(),
+        Number(this.zipCode.value.trim()),
+        Number(this.phone.value.trim()),
+        this.email.value.trim(),
+        this.password.value.trim(),
+        "USER"
+);
                         console.log(JSON.stringify(user));
                         //console.log(JSON.stringify(usuario));
                         //Creamos la respuesta para para enviarla al servidor en modo json

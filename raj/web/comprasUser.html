@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Carrito e historial de compras del usuario de RAJ." />
+    <title>Mis compras | RAJ</title>
+    <link rel="stylesheet" href="/CategoriaStyle.css" />
+    <link rel="stylesheet" href="/comprasUserStyle.css" />
+  </head>
+  <body>
+    <header class="top-navbar">
+      <a class="logo-tienda" href="/" aria-label="RAJ, página de inicio">
+        <span class="logo-letras" aria-hidden="true">RAJ</span>
+        RAJ
+      </a>
+
+      <nav class="navegacion-usuario" aria-label="Navegación principal">
+        <a href="/product.html">Productos</a>
+        <a href="/CategoriaUser.html">Categorías</a>
+        <a class="activo" href="/comprasUser.html" aria-current="page">Mis compras</a>
+      </nav>
+
+      <details class="user-menu-container">
+        <summary class="user-avatar" title="Mi cuenta">
+          <span aria-hidden="true">CP</span>
+        </summary>
+        <div class="dropdown-content">
+          <a href="chancePass.html">Cambiar contraseña</a>
+          <a href="signIn.html">Cerrar sesión / Login</a>
+        </div>
+      </details>
+    </header>
+
+    <main class="pagina-compras-usuario">
+      <header class="encabezado-pagina">
+        <div>
+          <p class="etiqueta">Área personal</p>
+          <h1>Mis compras</h1>
+          <p class="introduccion">
+            Revisa tu carrito, finaliza tu pedido y consulta tus compras anteriores.
+          </p>
+        </div>
+        <div class="resumen-carrito-cabecera" aria-label="Resumen del carrito">
+          <span>2 productos</span>
+          <strong>92,30 €</strong>
+        </div>
+      </header>
+
+      <section class="zona-carrito" aria-labelledby="titulo-carrito">
+        <div class="carrito-panel">
+          <div class="titulo-seccion">
+            <div>
+              <p class="etiqueta">Tu selección</p>
+              <h2 id="titulo-carrito">Carrito de productos</h2>
+            </div>
+            <a href="/product.html">Seguir comprando</a>
+          </div>
+
+          <ul class="lista-carrito" aria-label="Productos del carrito">
+            <li class="producto-carrito">
+              <div class="producto-carrito-icono" aria-hidden="true">WP</div>
+              <div class="producto-carrito-info">
+                <strong>Whey Protein</strong>
+                <span>RAJ · Vainilla · 1 kg</span>
+                <button type="button">Eliminar</button>
+              </div>
+              <div class="control-cantidad">
+                <label for="cantidad-whey">Cantidad</label>
+                <input id="cantidad-whey" name="cantidad-whey" type="number" min="1" value="2" />
+              </div>
+              <p class="precio-producto"><span>34,90 € / ud.</span><strong>69,80 €</strong></p>
+            </li>
+
+            <li class="producto-carrito">
+              <div class="producto-carrito-icono icono-verde" aria-hidden="true">CR</div>
+              <div class="producto-carrito-info">
+                <strong>Creatina Monohidrato</strong>
+                <span>Core Lab · 300 g</span>
+                <button type="button">Eliminar</button>
+              </div>
+              <div class="control-cantidad">
+                <label for="cantidad-creatina">Cantidad</label>
+                <input id="cantidad-creatina" name="cantidad-creatina" type="number" min="1" value="1" />
+              </div>
+              <p class="precio-producto"><span>22,50 € / ud.</span><strong>22,50 €</strong></p>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="resumen-pedido" aria-labelledby="titulo-resumen">
+          <p class="etiqueta">Resumen</p>
+          <h2 id="titulo-resumen">Tu pedido</h2>
+
+          <dl class="desglose-precio">
+            <div>
+              <dt>Subtotal</dt>
+              <dd>92,30 €</dd>
+            </div>
+            <div>
+              <dt>Envío</dt>
+              <dd class="envio-gratis">Gratis</dd>
+            </div>
+            <div>
+              <dt>Impuestos incluidos</dt>
+              <dd>19,38 €</dd>
+            </div>
+            <div class="total-pedido">
+              <dt>Total</dt>
+              <dd>92,30 €</dd>
+            </div>
+          </dl>
+
+          <form class="formulario-pedido" action="#" method="post">
+            <fieldset>
+              <legend>Datos de entrega</legend>
+              <div class="campo-pedido">
+                <label for="direccion">Dirección <span aria-hidden="true">*</span></label>
+                <input id="direccion" name="direccion" type="text" placeholder="Calle, número y piso" required />
+              </div>
+              <div class="campos-dobles">
+                <div class="campo-pedido">
+                  <label for="codigo-postal">Código postal <span aria-hidden="true">*</span></label>
+                  <input id="codigo-postal" name="codigo-postal" type="text" inputmode="numeric" placeholder="00000" required />
+                </div>
+                <div class="campo-pedido">
+                  <label for="ciudad">Ciudad <span aria-hidden="true">*</span></label>
+                  <input id="ciudad" name="ciudad" type="text" placeholder="Ciudad" required />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="metodos-pago">
+              <legend>Método de pago</legend>
+              <label>
+                <input name="metodo-pago" type="radio" value="tarjeta" checked />
+                <span>Tarjeta bancaria</span>
+              </label>
+              <label>
+                <input name="metodo-pago" type="radio" value="transferencia" />
+                <span>Transferencia</span>
+              </label>
+            </fieldset>
+
+            <button class="btn-finalizar" type="submit">Finalizar compra · 92,30 €</button>
+            <p class="nota-seguridad">Pago seguro y datos protegidos.</p>
+          </form>
+        </aside>
+      </section>
+
+      <section class="historial-compras" aria-labelledby="titulo-historial">
+        <div class="titulo-seccion">
+          <div>
+            <p class="etiqueta">Actividad</p>
+            <h2 id="titulo-historial">Historial de compras</h2>
+          </div>
+          <span class="contador-historial">1 compra</span>
+        </div>
+
+        <article class="compra-historial">
+          <header class="cabecera-compra-historial">
+            <div>
+              <span>Pedido</span>
+              <strong>#0001</strong>
+            </div>
+            <div>
+              <span>Fecha</span>
+              <time datetime="2025-01-01">1 ene 2025</time>
+            </div>
+            <div>
+              <span>Total</span>
+              <strong>34,90 €</strong>
+            </div>
+            <span class="estado-usuario pendiente">Pendiente</span>
+          </header>
+
+          <details class="detalle-compra">
+            <summary>Ver detalles del pedido</summary>
+            <div class="contenido-detalle">
+              <div class="producto-historial">
+                <span class="producto-carrito-icono" aria-hidden="true">WP</span>
+                <div>
+                  <strong>Whey Protein</strong>
+                  <small>1 unidad · 34,90 €</small>
+                </div>
+              </div>
+              <dl>
+                <div><dt>Subtotal</dt><dd>34,90 €</dd></div>
+                <div><dt>Envío</dt><dd>Gratis</dd></div>
+                <div><dt>Total</dt><dd>34,90 €</dd></div>
+              </dl>
+            </div>
+          </details>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

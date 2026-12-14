@@ -6,7 +6,7 @@
 class User {
 
     constructor(id, firstName, lastName, middleInitial, street, city, state, zip, phone,
-            email, password) {
+            email, password, role) {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
@@ -18,12 +18,13 @@ class User {
         this.phone = phone;
         this.email = email;
         this.password = password;
+        this.role = role; 
     }
 
     static fromJSON(json) {
         return new User(json.id, json.firstName, json.lastName, json.middleInitial,
                 json.street, json.city, json.state, json.zip, json.phone,
-                json.email, json.password);
+                json.email, json.password, json.role);
     }
 
 }

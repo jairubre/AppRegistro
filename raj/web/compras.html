@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Administración de compras de RAJ.">
+    <title>Compras | Administración RAJ</title>
+    <link rel="stylesheet" href="/productStyle.css">
+    <link rel="stylesheet" href="/comprasStyle.css">
+    <link rel="stylesheet" href="/adminNavStyle.css">
+  </head>
+  <body>
+    <input class="modal-toggle" id="mostrar-nueva-compra" type="checkbox">
+    <input class="modal-toggle" id="mostrar-editar-compra" type="checkbox">
+
+    <header class="admin-navbar">
+      <a class="admin-logo" href="/productAdmin.html" aria-label="RAJ Administración, inicio">
+        <span aria-hidden="true">RAJ</span>
+        <span><strong>RAJ</strong><small>Administración</small></span>
+      </a>
+      <nav class="admin-navegacion" aria-label="Navegación de administración">
+        <a href="/productAdmin.html">Productos</a>
+        <a href="/Categorias.html">Categorías</a>
+        <a class="activo" href="/compras.html" aria-current="page">Compras</a>
+      </nav>
+      <details class="admin-cuenta">
+        <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
+        <div class="admin-menu">
+          <strong>Administrador</strong>
+          <a href="/chancePass.html">Cambiar contraseña</a>
+          <a class="admin-salir" href="/signIn.html">Cerrar sesión</a>
+        </div>
+      </details>
+    </header>
+
+    <main class="pagina-productos pagina-compras">
+      <header class="cabecera cabecera-compras cabecera-admin-sin-logo">
+        <div>
+          <p class="etiqueta">Administración</p>
+          <h1>Compras</h1>
+          <p class="introduccion">
+            Consulta y supervisa las compras registradas en la tienda.
+          </p>
+        </div>
+        <div class="acciones-cabecera">
+          <button class="btn-actualizar btn-secundario-compra" type="button">
+            <svg viewbox="0 0 24 24" aria-hidden="true">
+              <path d="M20 7v5h-5M4 17v-5h5M6.1 8.2A7 7 0 0 1 18.8 7M5.2 17A7 7 0 0 0 17.9 15.8"></path>
+            </svg>
+            Actualizar
+          </button>
+          <label class="btn-actualizar" for="mostrar-nueva-compra">
+            <span class="simbolo-anadir" aria-hidden="true">+</span>
+            Nueva compra
+          </label>
+        </div>
+      </header>
+
+      <section class="resumen-compras" aria-label="Resumen de compras">
+        <article class="tarjeta-resumen tarjeta-importe">
+          <div class="icono-resumen" aria-hidden="true">
+            <svg viewbox="0 0 24 24">
+              <path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <div>
+            <p>Importe total acumulado</p>
+            <strong>34,90 €</strong>
+            <small>Importe de la compra de prueba</small>
+          </div>
+        </article>
+
+        <article class="tarjeta-resumen tarjeta-cantidad">
+          <div class="icono-resumen" aria-hidden="true">
+            <svg viewbox="0 0 24 24">
+              <path d="M6 7h15l-2 8H8L6 3H3m6 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"></path>
+            </svg>
+          </div>
+          <div>
+            <p>Compras registradas</p>
+            <strong>1</strong>
+            <small>1 compra pendiente</small>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel-tabla panel-compras" aria-labelledby="titulo-compras">
+        <div class="panel-cabecera cabecera-panel-compras">
+          <div>
+            <p class="etiqueta">Historial</p>
+            <h2 id="titulo-compras">Listado de compras</h2>
+          </div>
+
+          <form class="buscador-compras" action="#" method="get" role="search">
+            <label class="solo-lectores" for="buscar-compra">Buscar compra por ID</label>
+            <svg viewbox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+            <input id="buscar-compra" name="id" type="search" inputmode="numeric" placeholder="Buscar por ID...">
+            <button type="submit">Buscar</button>
+          </form>
+        </div>
+
+        <div class="tabla-contenedor">
+          <table class="tabla-compras">
+            <caption>
+              Compras registradas con fecha, usuario, estado y precio total.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Fecha de compra</th>
+                <th scope="col">Usuario</th>
+                <th scope="col">Estado</th>
+                <th scope="col" class="numero">Precio total</th>
+                <th scope="col" class="acciones-compra">Editar</th>
+                <th scope="col" class="acciones-compra">Borrar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="ID"><strong class="id-compra">#0001</strong></td>
+                <td data-label="Fecha de compra">
+                  <time datetime="2025-01-01T10:00">1 ene 2025 · 10:00</time>
+                </td>
+                <td data-label="Usuario">
+                  <div class="usuario-compra">
+                    <span aria-hidden="true">CP</span>
+                    <div>
+                      <strong>Cliente de prueba</strong>
+                      <small>cliente.prueba@email.com</small>
+                    </div>
+                  </div>
+                </td>
+                <td data-label="Estado">
+                  <span class="estado estado-pendiente">Pendiente</span>
+                </td>
+                <td data-label="Precio total" class="numero precio">34,90 €</td>
+                <td data-label="Editar" class="acciones-compra">
+                  <label class="btn-editar" for="mostrar-editar-compra" aria-label="Editar compra 0001" title="Editar compra">
+                    <svg viewbox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Zm10.5-13.3 3 3"></path></svg>
+                  </label>
+                </td>
+                <td data-label="Borrar" class="acciones-compra">
+                  <button class="btn-borrar" type="button" aria-label="Borrar compra 0001" title="Borrar compra">
+                    <svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"></path></svg>
+                  </button>
+                </td>
+              </tr>
+              </tbody>
+          </table>
+        </div>
+
+        <footer class="pie-tabla">
+          <p>Mostrando <strong>1</strong> de <strong>1</strong> resultado</p>
+          <nav class="paginacion" aria-label="Paginación de compras">
+            <a class="pagina deshabilitada" href="#" aria-label="Página anterior" aria-disabled="true">
+              <svg viewbox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+            </a>
+            <a class="pagina activa" href="#" aria-label="Página 1" aria-current="page">1</a>
+            <a class="pagina deshabilitada" href="#" aria-label="Página siguiente" aria-disabled="true">
+              <svg viewbox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            </a>
+          </nav>
+        </footer>
+      </section>
+
+      <footer class="pie-pagina">
+        <p>RAJ · Panel de administración</p>
+        <p>Registro de compras</p>
+      </footer>
+    </main>
+
+    <section class="modal-producto modal-nueva-compra" role="dialog" aria-modal="true" aria-labelledby="titulo-nueva-compra">
+      <label class="modal-fondo" for="mostrar-nueva-compra" aria-label="Cerrar formulario"></label>
+      <div class="modal-contenido modal-compra">
+        <header class="modal-cabecera">
+          <div>
+            <p class="etiqueta">Nuevo registro</p>
+            <h2 id="titulo-nueva-compra">Crear compra</h2>
+          </div>
+          <label class="btn-cerrar" for="mostrar-nueva-compra" aria-label="Cerrar formulario">×</label>
+        </header>
+
+        <form class="form-producto form-compra" action="#" method="post">
+          <div class="campo">
+            <label for="cliente-compra">Cliente</label>
+            <select id="cliente-compra" name="cliente">
+              <option value="">Sin cliente asociado</option>
+              <option value="1">Cliente de prueba</option>
+              </select>
+          </div>
+
+          <div class="campo">
+            <label for="estado-compra">Estado <span aria-hidden="true">*</span></label>
+            <select id="estado-compra" name="pending" required>
+              <option value="true">Pendiente</option>
+              <option value="false">Completada</option>
+            </select>
+          </div>
+
+          <fieldset class="selector-productos campo-completo">
+            <legend>Productos de la compra <span aria-hidden="true">*</span>
+</legend>
+            <div class="producto-seleccion">
+              <input id="nuevo-whey" name="productos" type="checkbox" value="whey-protein" checked>
+              <label for="nuevo-whey">
+                <span class="miniatura-producto">WP</span>
+                <span><strong>Whey Protein</strong><small>34,90 €</small></span>
+              </label>
+              <label class="cantidad-label" for="cantidad-whey">Cantidad</label>
+              <input id="cantidad-whey" name="cantidad-whey" type="number" min="1" value="1">
+            </div>
+            </fieldset>
+
+          <div class="total-formulario campo-completo">
+            <span>Precio total estimado</span>
+            <strong>34,90 €</strong>
+          </div>
+
+          <div class="acciones-formulario campo-completo">
+            <label class="btn-secundario" for="mostrar-nueva-compra">Cancelar</label>
+            <button class="btn-guardar" type="submit">Crear compra</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="modal-producto modal-editar-compra" role="dialog" aria-modal="true" aria-labelledby="titulo-editar-compra">
+      <label class="modal-fondo" for="mostrar-editar-compra" aria-label="Cerrar formulario de edición"></label>
+      <div class="modal-contenido modal-compra">
+        <header class="modal-cabecera">
+          <div>
+            <p class="etiqueta">Compra #0001</p>
+            <h2 id="titulo-editar-compra">Editar compra</h2>
+          </div>
+          <label class="btn-cerrar" for="mostrar-editar-compra" aria-label="Cerrar formulario">×</label>
+        </header>
+
+        <form class="form-producto form-compra" action="#" method="post">
+          <div class="campo">
+            <label for="editar-cliente">Cliente</label>
+            <select id="editar-cliente" name="cliente">
+              <option value="">Sin cliente asociado</option>
+              <option value="1" selected>Cliente de prueba</option>
+              </select>
+          </div>
+
+          <div class="campo">
+            <label for="editar-estado">Estado <span aria-hidden="true">*</span></label>
+            <select id="editar-estado" name="pending" required>
+              <option value="true" selected>Pendiente</option>
+              <option value="false">Completada</option>
+            </select>
+          </div>
+
+          <fieldset class="selector-productos campo-completo">
+            <legend>Productos de la compra <span aria-hidden="true">*</span>
+</legend>
+            <div class="producto-seleccion">
+              <input id="editar-whey" name="productos" type="checkbox" value="whey-protein" checked>
+              <label for="editar-whey">
+                <span class="miniatura-producto">WP</span>
+                <span><strong>Whey Protein</strong><small>34,90 €</small></span>
+              </label>
+              <label class="cantidad-label" for="editar-cantidad-whey">Cantidad</label>
+              <input id="editar-cantidad-whey" name="cantidad-whey" type="number" min="1" value="1">
+            </div>
+            </fieldset>
+
+          <div class="total-formulario campo-completo">
+            <span>Precio total</span>
+            <strong>34,90 €</strong>
+          </div>
+
+          <div class="acciones-formulario campo-completo">
+            <label class="btn-secundario" for="mostrar-editar-compra">Cancelar</label>
+            <button class="btn-guardar" type="submit">Guardar cambios</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

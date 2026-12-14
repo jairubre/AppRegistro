@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Categorías de productos de suplementación RAJ." />
+    <title>Categorías | RAJ</title>
+    <link rel="stylesheet" href="/CategoriaStyle.css" />
+  </head>
+  <body>
+    <header class="top-navbar">
+      <a class="logo-tienda" href="/" aria-label="RAJ, página de inicio">
+        <span class="logo-letras" aria-hidden="true">RAJ</span>
+        RAJ
+      </a>
+
+      <nav class="navegacion-usuario" aria-label="Navegación principal">
+        <a href="/product.html">Productos</a>
+        <a class="activo" href="/CategoriaUser.html" aria-current="page">Categorías</a>
+        <a href="/comprasUser.html">Mis compras</a>
+      </nav>
+
+      <details class="user-menu-container">
+        <summary class="user-avatar" title="Mi cuenta">
+          <span aria-hidden="true">CP</span>
+        </summary>
+
+        <div class="dropdown-content">
+          <a href="chancePass.html">Cambiar contraseña</a>
+          <a href="signIn.html">Cerrar sesión / Login</a>
+        </div>
+      </details>
+    </header>
+
+    <main class="pagina-productos">
+      <header class="cabecera cabecera-sin-marca">
+        <div>
+          <p class="etiqueta">Catálogo</p>
+          <h1>Categorías</h1>
+          <p class="introduccion">
+            Explora nuestros productos por categoría y encuentra lo que necesitas.
+          </p>
+        </div>
+        <p class="contador"><strong>6</strong> categorías</p>
+      </header>
+
+      <section class="panel-tabla" aria-labelledby="titulo-categorias">
+        <div class="panel-cabecera">
+          <div>
+            <p class="etiqueta">Organización</p>
+            <h2 id="titulo-categorias">Categorías de productos</h2>
+          </div>
+          <span class="actualizacion">Catálogo actualizado</span>
+        </div>
+
+        <div class="tabla-contenedor">
+          <table class="tabla-categorias tabla-categorias-user">
+            <caption>
+              Categorías y subcategorías disponibles en el catálogo.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Categoría</th>
+                <th scope="col">Subcategoría</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">PR</span>
+                    <strong>Proteínas</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Proteína de suero</span>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">PR</span>
+                    <strong>Proteínas</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Proteína vegetal</span>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">RE</span>
+                    <strong>Rendimiento</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Creatina</span>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">EN</span>
+                    <strong>Energía</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Preentreno</span>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">SA</span>
+                    <strong>Salud</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Vitaminas</span>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Categoría">
+                  <div class="categoria-info">
+                    <span class="categoria-icono" aria-hidden="true">SN</span>
+                    <strong>Snacks</strong>
+                  </div>
+                </td>
+                <td data-label="Subcategoría">
+                  <span class="subcategoria">Barritas proteicas</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer>
+        <p>RAJ · Suplementación deportiva</p>
+        <p>Categorías del catálogo</p>
+      </footer>
+    </main>
+  </body>
+</html>
