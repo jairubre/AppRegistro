@@ -155,19 +155,19 @@ INSERT INTO category (id, nameCategory, parentCategory_id) VALUES
 INSERT INTO product (id, name, description, brand, imageUrl, price, stock) VALUES
     (1, 'Whey Protein 1kg',
         'Proteína de suero de leche con 24 g de proteína por toma. Sabor chocolate.',
-        'RAJ Nutrition', 'img/products/whey-1kg.webp', 29.99, 50),
+        'RAJ Nutrition', 'img/whey-1kg.webp', 29.99, 50),
     (2, 'Proteína de guisante 1kg',
         'Proteína vegetal apta para veganos. Sabor neutro.',
-        'RAJ Nutrition', 'img/products/pea-1kg.webp', 27.99, 30),
+        'RAJ Nutrition', 'img/pea-1kg.webp', 27.99, 30),
     (3, 'Creatina Monohidrato 300g',
         'Creatina monohidrato micronizada, 3 g por toma.',
-        'RAJ Nutrition', 'img/products/creatina-300g.webp', 19.99, 80),
+        'RAJ Nutrition', 'img/creatina-300g.webp', 19.99, 80),
     (4, 'Pre-entreno Explosive',
         'Pre-entreno con cafeína y beta-alanina. Sabor frutos rojos.',
-        'RAJ Nutrition', 'img/products/preworkout.webp', 24.99, 40),
+        'RAJ Nutrition', 'img/preworkout.webp', 24.99, 40),
     (5, 'Omega 3 90 cápsulas',
         'Aceite de pescado con EPA y DHA.',
-        'RAJ Nutrition', 'img/products/omega3.webp', 12.99, 60);
+        'RAJ Nutrition', 'img/omega3.webp', 12.99, 60);
 
 -- Un mismo producto puede estar en varias categorías
 INSERT INTO product_category (product_id, category_id) VALUES
