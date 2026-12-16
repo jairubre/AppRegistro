@@ -61,73 +61,9 @@
                 <th scope="col">Subcategoría</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td data-label="Categoría">
-                  <div class="categoria-info">
-                    <span class="categoria-icono" aria-hidden="true">PR</span>
-                    <strong>Proteínas</strong>
-                  </div>
-                </td>
-                <td data-label="Subcategoría">
-                  <span class="subcategoria">Proteína de suero</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Categoría">
-                  <div class="categoria-info">
-                    <span class="categoria-icono" aria-hidden="true">PR</span>
-                    <strong>Proteínas</strong>
-                  </div>
-                </td>
-                <td data-label="Subcategoría">
-                  <span class="subcategoria">Proteína vegetal</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Categoría">
-                  <div class="categoria-info">
-                    <span class="categoria-icono" aria-hidden="true">RE</span>
-                    <strong>Rendimiento</strong>
-                  </div>
-                </td>
-                <td data-label="Subcategoría">
-                  <span class="subcategoria">Creatina</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Categoría">
-                  <div class="categoria-info">
-                    <span class="categoria-icono" aria-hidden="true">EN</span>
-                    <strong>Energía</strong>
-                  </div>
-                </td>
-                <td data-label="Subcategoría">
-                  <span class="subcategoria">Preentreno</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Categoría">
-                  <div class="categoria-info">
-                    <span class="categoria-icono" aria-hidden="true">SA</span>
-                    <strong>Salud</strong>
-                  </div>
-                </td>
-                <td data-label="Subcategoría">
-                  <span class="subcategoria">Vitaminas</span>
-                </td>
-              </tr>
-              <tr>
-                <td data-label="Categoría">
-                  <div class="categoria-info">
-                    <span class="categoria-icono" aria-hidden="true">SN</span>
-                    <strong>Snacks</strong>
-                  </div>
-                </td>
-                <td data-label="Subcategoría">
-                  <span class="subcategoria">Barritas proteicas</span>
-                </td>
-              </tr>
+            <!-- generar dinamicamente. poner id al tbody--> 
+            <tbody id="categoria">
+           
             </tbody>
           </table>
         </div>
@@ -139,4 +75,6 @@
       </footer>
     </main>
   </body>
+      <!-- Importación de tu controlador como módulo JS -->
+         <script type="module" src="./js/categiruaController.js"></script>
 </html>
