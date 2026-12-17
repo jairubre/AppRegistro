@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/javascript.js to edit this template
  */
 
-import {Category} from './Category.js';
+//import {Category} from './Category.js';
 
 class Product {
 
