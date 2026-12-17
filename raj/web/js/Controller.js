@@ -241,7 +241,7 @@ class SignInController {
                 console.log("Usuario autenticado:", usuarioEncontrado);
                 
                 // Redirigir a la página principal
-                window.location.href = "mainPage.html";
+                window.location.href = "product.html";
             } else {
                 //este error me salta cuando meto los caracteres de la contraseña bien pero no coincide.
                 this.mostrarMensaje("Correo o contraseña incorrectos.");

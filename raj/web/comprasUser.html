@@ -5,32 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Carrito e historial de compras del usuario de RAJ." />
     <title>Mis compras | RAJ</title>
-    <link rel="stylesheet" href="/CategoriaStyle.css" />
-    <link rel="stylesheet" href="/comprasUserStyle.css" />
+    <link rel="stylesheet" href="css/CategoriaStyle.css" />
+    <link rel="stylesheet" href="css/comprasUserStyle.css" />
   </head>
   <body>
     <header class="top-navbar">
-      <a class="logo-tienda" href="/" aria-label="RAJ, página de inicio">
+    <a class="logo-tienda" href="product.html" aria-label="RAJ, página de inicio">
         <span class="logo-letras" aria-hidden="true">RAJ</span>
         RAJ
-      </a>
+    </a>
 
-      <nav class="navegacion-usuario" aria-label="Navegación principal">
-        <a href="/product.html">Productos</a>
-        <a href="/CategoriaUser.html">Categorías</a>
-        <a class="activo" href="/comprasUser.html" aria-current="page">Mis compras</a>
-      </nav>
+    <nav class="navegacion-usuario" aria-label="Navegación principal">
+        <a href="product.html">Productos</a>
+        <a class="activo" href="CategoriaUser.html" aria-current="page">Categorías</a>
+        <a href="comprasUser.html">Mis compras</a>
+    </nav>
 
-      <details class="user-menu-container">
+    <details class="user-menu-container">
         <summary class="user-avatar" title="Mi cuenta">
-          <span aria-hidden="true">CP</span>
+            <span aria-hidden="true">US</span>
         </summary>
         <div class="dropdown-content">
-          <a href="chancePass.html">Cambiar contraseña</a>
-          <a href="signIn.html">Cerrar sesión / Login</a>
+            <a href="chancePass.html">Cambiar contraseña</a>
+            <a href="signIn.html">Cerrar sesión / Login</a>
         </div>
-      </details>
-    </header>
+    </details>
+</header>
 
     <main class="pagina-compras-usuario">
       <header class="encabezado-pagina">
@@ -54,7 +54,7 @@
               <p class="etiqueta">Tu selección</p>
               <h2 id="titulo-carrito">Carrito de productos</h2>
             </div>
-            <a href="/product.html">Seguir comprando</a>
+            <a class="btn-seguir-comprando" href="product.html">Seguir comprando</a>
           </div>
 
           <ul class="lista-carrito" aria-label="Productos del carrito">

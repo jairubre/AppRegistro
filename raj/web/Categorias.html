@@ -5,32 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Administración de categorías de productos RAJ." />
     <title>Categorías | RAJ</title>
-    <link rel="stylesheet" href="/productStyle.css" />
-    <link rel="stylesheet" href="/adminNavStyle.css" />
+    <link rel="stylesheet" href="css/productStyle.css" />
+    <link rel="stylesheet" href="css/adminNavStyle.css" />
   </head>
   <body>
     <input class="modal-toggle" id="mostrar-categoria" type="checkbox" />
     <input class="modal-toggle" id="editar-categoria" type="checkbox" />
 
     <header class="admin-navbar">
-      <a class="admin-logo" href="/productAdmin.html" aria-label="RAJ Administración, inicio">
+    <a class="admin-logo" href="productAdmin.html" aria-label="RAJ Administración, inicio">
         <span aria-hidden="true">RAJ</span>
         <span><strong>RAJ</strong><small>Administración</small></span>
-      </a>
-      <nav class="admin-navegacion" aria-label="Navegación de administración">
-        <a href="/productAdmin.html">Productos</a>
-        <a class="activo" href="/Categorias.html" aria-current="page">Categorías</a>
-        <a href="/compras.html">Compras</a>
-      </nav>
-      <details class="admin-cuenta">
+    </a>
+
+    <nav class="admin-navegacion" aria-label="Navegación de administración">
+        <a href="productAdmin.html">Productos</a>
+        <a class="activo" href="Categorias.html" aria-current="page">Categorías</a>
+        <a href="compras.html">Compras</a>
+    </nav>
+
+    <details class="admin-cuenta">
         <summary title="Cuenta de administrador"><span aria-hidden="true">AD</span></summary>
         <div class="admin-menu">
-          <strong>Administrador</strong>
-          <a href="/chancePass.html">Cambiar contraseña</a>
-          <a class="admin-salir" href="/signIn.html">Cerrar sesión</a>
+            <strong>Administrador</strong>
+            <a href="chancePass.html">Cambiar contraseña</a>
+            <a class="admin-salir" href="signIn.html">Cerrar sesión</a>
         </div>
-      </details>
-    </header>
+    </details>
+</header>
 
     <main class="pagina-productos pagina-admin">
       <header class="cabecera cabecera-admin-sin-logo">
